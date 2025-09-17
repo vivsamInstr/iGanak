@@ -1,0 +1,27 @@
+                       
+                 Balance Sheet as of [Date]
+
+ASSETS                                   LIABILITIES
+--------------------------------------------------
+Current Assets:                          Current Liabilities:
+   Cash                 $10,000              Accounts Payable       $5,000
+   Accounts Receivable  $8,000               Short-Term Loans       $2,000
+   Inventory            $12,000              Taxes Payable          $1,000
+--------------------------------------------------
+Total Current Assets  $30,000              Total Current Liab.    $8,000
+
+Non-Current Assets:                      Long-Term Liabilities:
+   Property, Plant, Equip. $70,000          Long-Term Debt         $20,000
+--------------------------------------------------
+Total Non-Current Assets  $70,000          Total Long-Term Liab.  $20,000
+
+TOTAL ASSETS          $100,000           TOTAL LIABILITIES      $28,000
+
+                                         OWNER'S EQUITY
+                                         --------------------------------
+                                         Common Stock           $50,000
+                                         Retained Earnings      $22,000
+                                         --------------------------------
+                                         TOTAL OWNER'S EQUITY   $72,000
+
+                                         TOTAL LIAB. & EQUITY   $100,000

@@ -1,0 +1,4 @@
+# Service account keys
+*.json
+.env
+__pycache__/
